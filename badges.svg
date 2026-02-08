@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="100%" style="stop-color:#FFA500"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C0C0C0"/>
+      <stop offset="100%" style="stop-color:#A0A0A0"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#CD7F32"/>
+      <stop offset="100%" style="stop-color:#B8860B"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00F5D4"/>
+      <stop offset="100%" style="stop-color:#00D4AA"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6"/>
+      <stop offset="100%" style="stop-color:#6D28D9"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Row 1: 5 badges -->
+  <!-- Badge 1: First Bounty -->
+  <g transform="translate(40, 40)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="url(#teal)"/>
+    <text x="30" y="25" font-family="Arial" font-size="20" fill="#0a0a0f" text-anchor="middle">1</text>
+    <text x="30" y="40" font-family="Arial" font-size="8" fill="#0a0a0f" text-anchor="middle">FIRST</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">First Bounty</text>
+  </g>
+
+  <!-- Badge 2: $100 Earned -->
+  <g transform="translate(120, 40)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="url(#gold)"/>
+    <text x="30" y="28" font-family="Arial" font-size="14" font-weight="bold" fill="#0a0a0f" text-anchor="middle">$100</text>
+    <text x="30" y="40" font-family="Arial" font-size="7" fill="#0a0a0f" text-anchor="middle">EARNED</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">Centurion</text>
+  </g>
+
+  <!-- Badge 3: Speed Demon -->
+  <g transform="translate(200, 40)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="url(#purple)"/>
+    <text x="30" y="35" font-family="Arial" font-size="24" fill="#fff" text-anchor="middle">&#9889;</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">Speed Demon</text>
+  </g>
+
+  <!-- Badge 4: 5 Streak -->
+  <g transform="translate(280, 40)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="#FF6B6B"/>
+    <text x="30" y="25" font-family="Arial" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+    <text x="30" y="40" font-family="Arial" font-size="8" fill="#fff" text-anchor="middle">STREAK</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">On Fire</text>
+  </g>
+
+  <!-- Badge 5: 10 Bounties -->
+  <g transform="translate(360, 40)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="url(#bronze)"/>
+    <text x="30" y="28" font-family="Arial" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">10</text>
+    <text x="30" y="40" font-family="Arial" font-size="6" fill="#fff" text-anchor="middle">BOUNTIES</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">Hunter</text>
+  </g>
+
+  <!-- Row 2: 5 badges -->
+  <!-- Badge 6: $500 Earned -->
+  <g transform="translate(40, 140)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="url(#silver)"/>
+    <text x="30" y="28" font-family="Arial" font-size="12" font-weight="bold" fill="#0a0a0f" text-anchor="middle">$500</text>
+    <text x="30" y="40" font-family="Arial" font-size="7" fill="#0a0a0f" text-anchor="middle">EARNED</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">Big Earner</text>
+  </g>
+
+  <!-- Badge 7: 25 Bounties -->
+  <g transform="translate(120, 140)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="url(#silver)"/>
+    <text x="30" y="28" font-family="Arial" font-size="16" font-weight="bold" fill="#0a0a0f" text-anchor="middle">25</text>
+    <text x="30" y="40" font-family="Arial" font-size="6" fill="#0a0a0f" text-anchor="middle">BOUNTIES</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">Veteran</text>
+  </g>
+
+  <!-- Badge 8: Night Owl -->
+  <g transform="translate(200, 140)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="#1a1a2e"/>
+    <text x="30" y="35" font-family="Arial" font-size="22" fill="#fff" text-anchor="middle">&#127769;</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">Night Owl</text>
+  </g>
+
+  <!-- Badge 9: Multi-Skill -->
+  <g transform="translate(280, 140)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="#4ECDC4"/>
+    <text x="30" y="35" font-family="Arial" font-size="22" fill="#0a0a0f" text-anchor="middle">&#9733;</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">Multi-Skill</text>
+  </g>
+
+  <!-- Badge 10: $1000 Legend -->
+  <g transform="translate(360, 140)" filter="url(#shadow)">
+    <circle cx="30" cy="30" r="28" fill="url(#gold)" stroke="#FFD700" stroke-width="3"/>
+    <text x="30" y="28" font-family="Arial" font-size="11" font-weight="bold" fill="#0a0a0f" text-anchor="middle">$1000</text>
+    <text x="30" y="40" font-family="Arial" font-size="7" fill="#0a0a0f" text-anchor="middle">LEGEND</text>
+    <text x="30" y="72" font-family="Arial" font-size="10" fill="#fff" text-anchor="middle">Legend</text>
+  </g>
+
+  <!-- Preview Mockup Title -->
+  <text x="400" y="280" font-family="Arial" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">Bounty Hunter Achievement Badges</text>
+  <text x="400" y="300" font-family="Arial" font-size="12" fill="#888" text-anchor="middle">10 Unique SVG Badges for owockibot.xyz</text>
+</svg>
